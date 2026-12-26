@@ -2,6 +2,8 @@
 
 BepInEx gorilla tag mod that puts your youtube live chat on a little tablet on your wrist if it works properly.
 
+[![GitHub Downloads](https://img.shields.io/github/downloads/Olibobs81/InGameYoutubeChat/total)](https://github.com/Olibobs81/InGameYoutubeChat)
+
 ## how to install la mod
 
 Drop `InGameYoutubeChat.dll` into `Gorilla Tag/BepInEx/plugins/` like usual.
